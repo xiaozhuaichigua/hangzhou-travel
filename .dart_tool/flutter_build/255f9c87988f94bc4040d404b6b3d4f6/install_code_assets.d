@@ -1,0 +1,1 @@
+ C:\\sample\\hangzhou_travel\\.dart_tool\\flutter_build\\255f9c87988f94bc4040d404b6b3d4f6\\native_assets.json: 

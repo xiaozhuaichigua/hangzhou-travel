@@ -1,0 +1,10 @@
+C:/sample/hangzhou_travel/build/windows/x64/CMakeFiles/INSTALL.dir
+C:/sample/hangzhou_travel/build/windows/x64/CMakeFiles/ALL_BUILD.dir
+C:/sample/hangzhou_travel/build/windows/x64/CMakeFiles/ZERO_CHECK.dir
+C:/sample/hangzhou_travel/build/windows/x64/flutter/CMakeFiles/flutter_wrapper_plugin.dir
+C:/sample/hangzhou_travel/build/windows/x64/flutter/CMakeFiles/flutter_wrapper_app.dir
+C:/sample/hangzhou_travel/build/windows/x64/flutter/CMakeFiles/flutter_assemble.dir
+C:/sample/hangzhou_travel/build/windows/x64/flutter/CMakeFiles/INSTALL.dir
+C:/sample/hangzhou_travel/build/windows/x64/runner/CMakeFiles/hangzhou_travel.dir
+C:/sample/hangzhou_travel/build/windows/x64/runner/CMakeFiles/INSTALL.dir
+C:/sample/hangzhou_travel/build/windows/x64/runner/CMakeFiles/ALL_BUILD.dir

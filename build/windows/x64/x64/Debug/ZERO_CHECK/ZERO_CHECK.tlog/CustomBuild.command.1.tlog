@@ -1,0 +1,10 @@
+^C:\SAMPLE\HANGZHOU_TRAVEL\BUILD\WINDOWS\X64\CMAKEFILES\ACEC2F7BFF79BC86E3484F6A17131DF5\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/sample/hangzhou_travel/windows -BC:/sample/hangzhou_travel/build/windows/x64 --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/sample/hangzhou_travel/build/windows/x64/hangzhou_travel.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
